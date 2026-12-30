@@ -13,8 +13,7 @@
 ---
 
 ## 🌍 About Me
-
-I'm a **Research Associate** specializing in atmospheric science, emissions inventory assessment, and air quality modeling. With a PhD in Atmospheric Physics from the University of Chinese Academy of Sciences, I combine rigorous scientific training with practical programming expertise to solve complex environmental challenges.
+I'm a **Modeling & Assessment Specialist** in the Air Quality Division at the **Texas Commission on Environmental Quality (TCEQ)**, specializing in atmospheric science, emissions inventory assessment, and air quality modeling. With a PhD in Atmospheric Physics from the University of Chinese Academy of Sciences, I combine rigorous scientific training with practical programming expertise to solve complex environmental challenges.
 
 ### 🎯 Research Focus
 
